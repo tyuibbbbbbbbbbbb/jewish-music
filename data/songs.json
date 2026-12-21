@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T20:02:04.648Z",
+  "generatedAt": "2026-12-21T04:58:03.701Z",
   "totalSongs": 200,
   "totalTranscribed": 0,
   "songs": [
@@ -85,13 +85,13 @@
       "id": "34afd5503445",
       "videoId": "E01BBtVXHWA",
       "title": "ישי ריבו - הנשמה לא meta",
-      "artist": "ישי ריבו",
+      "artist": "ישי ריבו | Ishay Ribo",
       "channel": "ישי ריבו | Ishay Ribo",
       "link": "https://www.youtube.com/watch?v=E01BBtVXHWA",
       "thumbnail": "https://raw.githubusercontent.com/tyuibbbbbbbbbbbb/jewish-music/main/data/images/34afd5503445.jpg",
       "description": "",
-      "publishedAt": "9mo ago",
-      "isNew": false,
+      "publishedAt": "10mo ago",
+      "isNew": true,
       "firstSeen": "2026-05-15T11:31:32.180Z"
     },
     {
@@ -2262,7 +2262,7 @@
       "thumbnail": "https://raw.githubusercontent.com/tyuibbbbbbbbbbbb/jewish-music/main/data/images/dc571c26625d.jpg",
       "description": "",
       "publishedAt": "10y ago",
-      "isNew": false,
+      "isNew": true,
       "firstSeen": "2026-05-15T14:24:43.322Z"
     },
     {
@@ -2522,7 +2522,7 @@
       "thumbnail": "https://raw.githubusercontent.com/tyuibbbbbbbbbbbb/jewish-music/main/data/images/1233e1af2542.jpg",
       "description": "",
       "publishedAt": "2y ago",
-      "isNew": true,
+      "isNew": false,
       "firstSeen": "2026-05-15T14:24:43.322Z"
     },
     {
@@ -2548,7 +2548,7 @@
       "thumbnail": "https://raw.githubusercontent.com/tyuibbbbbbbbbbbb/jewish-music/main/data/images/35dd35189b34.jpg",
       "description": "",
       "publishedAt": "3y ago",
-      "isNew": true,
+      "isNew": false,
       "firstSeen": "2026-05-15T14:24:43.322Z"
     },
     {
@@ -2600,7 +2600,7 @@
       "thumbnail": "https://raw.githubusercontent.com/tyuibbbbbbbbbbbb/jewish-music/main/data/images/4d021c385c09.jpg",
       "description": "",
       "publishedAt": "14y ago",
-      "isNew": true,
+      "isNew": false,
       "firstSeen": "2026-05-15T14:24:43.322Z"
     }
   ],
