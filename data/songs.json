@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T00:13:08.148Z",
+  "generatedAt": "2026-12-24T11:25:24.557Z",
   "totalSongs": 200,
   "totalTranscribed": 0,
   "songs": [
@@ -13,7 +13,7 @@
       "thumbnail": "https://raw.githubusercontent.com/tyuibbbbbbbbbbbb/jewish-music/main/data/images/694cef3e5bf9.jpg",
       "description": "",
       "publishedAt": "9mo ago",
-      "isNew": false,
+      "isNew": true,
       "firstSeen": "2026-05-15T11:31:32.180Z"
     },
     {
